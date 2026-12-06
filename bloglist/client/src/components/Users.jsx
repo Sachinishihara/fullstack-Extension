@@ -30,6 +30,7 @@ const Users = () => {
           <TableHead>
             <TableRow>
               <TableCell>Name</TableCell>
+              <TableCell>Username</TableCell>
               <TableCell>Blogs created</TableCell>
             </TableRow>
           </TableHead>
@@ -40,6 +41,7 @@ const Users = () => {
                 <TableCell>
                   <Link to={`/users/${user.id}`}>{user.name}</Link>
                 </TableCell>
+                <TableCell>{user.username}</TableCell>
                 <TableCell>{user.blogs.length}</TableCell>
               </TableRow>
             ))}
